@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0396-rotate-function](https://github.com/Satish-53/Leetcode_Solution/tree/master/0396-rotate-function) |
 | [0414-third-maximum-number](https://github.com/Satish-53/Leetcode_Solution/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/Satish-53/Leetcode_Solution/tree/master/0416-partition-equal-subset-sum) |
+| [0427-construct-quad-tree](https://github.com/Satish-53/Leetcode_Solution/tree/master/0427-construct-quad-tree) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Satish-53/Leetcode_Solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Satish-53/Leetcode_Solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/Satish-53/Leetcode_Solution/tree/master/0455-assign-cookies) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/Satish-53/Leetcode_Solution/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Satish-53/Leetcode_Solution/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/Satish-53/Leetcode_Solution/tree/master/0324-wiggle-sort-ii) |
+| [0427-construct-quad-tree](https://github.com/Satish-53/Leetcode_Solution/tree/master/0427-construct-quad-tree) |
 | [0654-maximum-binary-tree](https://github.com/Satish-53/Leetcode_Solution/tree/master/0654-maximum-binary-tree) |
 ## Stack
 |  |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Satish-53/Leetcode_Solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Satish-53/Leetcode_Solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/Satish-53/Leetcode_Solution/tree/master/0257-binary-tree-paths) |
+| [0427-construct-quad-tree](https://github.com/Satish-53/Leetcode_Solution/tree/master/0427-construct-quad-tree) |
 | [0654-maximum-binary-tree](https://github.com/Satish-53/Leetcode_Solution/tree/master/0654-maximum-binary-tree) |
 ## Monotonic Stack
 |  |
@@ -613,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Satish-53/Leetcode_Solution/tree/master/0064-minimum-path-sum) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Satish-53/Leetcode_Solution/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0427-construct-quad-tree](https://github.com/Satish-53/Leetcode_Solution/tree/master/0427-construct-quad-tree) |
 | [1672-richest-customer-wealth](https://github.com/Satish-53/Leetcode_Solution/tree/master/1672-richest-customer-wealth) |
 ## Greedy
 |  |
