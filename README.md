@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Satish-53/Leetcode_Solution/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Satish-53/Leetcode_Solution/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/Satish-53/Leetcode_Solution/tree/master/0316-remove-duplicate-letters) |
+| [0394-decode-string](https://github.com/Satish-53/Leetcode_Solution/tree/master/0394-decode-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Satish-53/Leetcode_Solution/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0654-maximum-binary-tree](https://github.com/Satish-53/Leetcode_Solution/tree/master/0654-maximum-binary-tree) |
 | [1021-remove-outermost-parentheses](https://github.com/Satish-53/Leetcode_Solution/tree/master/1021-remove-outermost-parentheses) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Satish-53/Leetcode_Solution/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/Satish-53/Leetcode_Solution/tree/master/0234-palindrome-linked-list) |
 | [0342-power-of-four](https://github.com/Satish-53/Leetcode_Solution/tree/master/0342-power-of-four) |
+| [0394-decode-string](https://github.com/Satish-53/Leetcode_Solution/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/Satish-53/Leetcode_Solution/tree/master/0509-fibonacci-number) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Satish-53/Leetcode_Solution/tree/master/2487-remove-nodes-from-linked-list) |
 ## Memoization
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Satish-53/Leetcode_Solution/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Satish-53/Leetcode_Solution/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/Satish-53/Leetcode_Solution/tree/master/0389-find-the-difference) |
+| [0394-decode-string](https://github.com/Satish-53/Leetcode_Solution/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/Satish-53/Leetcode_Solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Satish-53/Leetcode_Solution/tree/master/0415-add-strings) |
 | [1021-remove-outermost-parentheses](https://github.com/Satish-53/Leetcode_Solution/tree/master/1021-remove-outermost-parentheses) |
