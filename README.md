@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Satish-53/Leetcode_Solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/Satish-53/Leetcode_Solution/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Satish-53/Leetcode_Solution/tree/master/0485-max-consecutive-ones) |
+| [0500-keyboard-row](https://github.com/Satish-53/Leetcode_Solution/tree/master/0500-keyboard-row) |
 | [0523-continuous-subarray-sum](https://github.com/Satish-53/Leetcode_Solution/tree/master/0523-continuous-subarray-sum) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Satish-53/Leetcode_Solution/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Satish-53/Leetcode_Solution/tree/master/0628-maximum-product-of-three-numbers) |
@@ -435,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/Satish-53/Leetcode_Solution/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/Satish-53/Leetcode_Solution/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/Satish-53/Leetcode_Solution/tree/master/0415-add-strings) |
+| [0500-keyboard-row](https://github.com/Satish-53/Leetcode_Solution/tree/master/0500-keyboard-row) |
 | [1021-remove-outermost-parentheses](https://github.com/Satish-53/Leetcode_Solution/tree/master/1021-remove-outermost-parentheses) |
 | [3136-valid-word](https://github.com/Satish-53/Leetcode_Solution/tree/master/3136-valid-word) |
 ## Trie
@@ -563,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/Satish-53/Leetcode_Solution/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Satish-53/Leetcode_Solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Satish-53/Leetcode_Solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0500-keyboard-row](https://github.com/Satish-53/Leetcode_Solution/tree/master/0500-keyboard-row) |
 | [0523-continuous-subarray-sum](https://github.com/Satish-53/Leetcode_Solution/tree/master/0523-continuous-subarray-sum) |
 | [0645-set-mismatch](https://github.com/Satish-53/Leetcode_Solution/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Satish-53/Leetcode_Solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
